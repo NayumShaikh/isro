@@ -1,0 +1,160 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Top header section */
+.top-header {
+    background-color: #0b2c52;
+    color: white;
+    display: flex;
+    
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 50px;
+}
+
+.top-header img {
+    height: 200px;
+}
+
+.top-header h1 {
+    font-size: 50px;
+    margin: 0;
+    text-align: center;
+}
+
+.sub-text {
+    font-size: 20px;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #113c70;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 20px;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar ul li {
+    position: relative;
+    margin: 0 15px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 8px;
+}
+
+.navbar ul li a:hover {
+    background-color: #0b2c52;
+    border-radius: 10px;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    align-items: center;
+}
+
+.search-box input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+.search-box button {
+    background-color: #fff;
+    border: none;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.img-container {
+    position: relative;
+    font-family: Arial, sans-serif;
+    
+
+}
+
+.img-container img {
+    width: 350px;
+    height: 350px;
+    border-radius: 10px;
+    display: flex;
+}
+
+.text-block {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    width: 280px;
+    color:blue;
+    padding: 25px;
+    text-align: left;
+}
+
+.text-block h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.text-block .date {
+    color: yellow;
+    margin: 5px 0;
+    font-weight: bold;
+}
+
+.text-block .more {
+    font-size: 28px;
+    margin: 0;
+}
+#footer{
+    padding: 15px;
+    justify-content: space-between;
+   
+    
+    background-color: #0b2c52;
+    color: #fff;
+}
+#box1{
+   display: grid;
+   flex-wrap: wrap;
+   padding: 10px;
+   width: 350px;
+   border: none;
+   border-radius: 10px;
+}
+
+#box1:hover{
+    background-color: #ffffff38;
+    transition-duration: .5s;
+}
+#box2{
+    display: grid;
+    padding: 10px;
+}
+#box3{
+    display: grid;
+    padding: 10px;
+
+}
+span:hover{
+    color: black;
+}
+#gimg{
+    height: 300px;
+    width: 270px;
+    border-radius: 10px;
+}
